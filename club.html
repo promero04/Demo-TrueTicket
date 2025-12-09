@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrueTicket | Panel del Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="club">
+  <div class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Panel del Club</p>
+        <h1>Gestiona eventos y validaciones</h1>
+        <p class="sub">Crea y edita eventos, revisa ocupación y valida entradas como si estuvieras en el torno.</p>
+      </div>
+      <div class="chip">Ver también: <a class="link-inline" href="usuario.html">Modo Usuario</a></div>
+    </header>
+
+    <section id="feedback" class="feedback" aria-live="polite"></section>
+
+    <section class="block club">
+      <div class="grid two">
+        <div class="card">
+          <h3>Crear evento</h3>
+          <form id="eventForm" class="form">
+            <label>Nombre del evento
+              <input required id="eventName" type="text" placeholder="Ej. Real Sociedad vs X">
+            </label>
+            <label>Fecha
+              <input required id="eventDate" type="date">
+            </label>
+            <label>Estadio
+              <input required id="eventStadium" type="text" placeholder="Reale Arena">
+            </label>
+            <label>Aforo máximo
+              <input required id="eventCapacity" type="number" min="1" step="1" placeholder="39313">
+            </label>
+            <button type="submit">Crear evento</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Validar entrada (torno)</h3>
+          <label>ID de ticket
+            <input id="tokenValidate" type="number" min="1" placeholder="Introduce tokenId">
+          </label>
+          <button id="validateBtn">Validar entrada</button>
+        </div>
+      </div>
+
+      <div>
+        <h3>Resumen de eventos</h3>
+        <div id="clubEvents" class="cards"></div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TrueTicket | Modo Usuario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="usuario">
+  <div class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Modo Usuario</p>
+        <h1>Compra y consulta tus entradas</h1>
+        <p class="sub">Interactúa con el smart contract simulado: compra tickets y revisa su estado.</p>
+      </div>
+      <div class="chip">Ver también: <a class="link-inline" href="club.html">Panel del Club</a></div>
+    </header>
+
+    <section id="feedback" class="feedback" aria-live="polite"></section>
+
+    <section class="block">
+      <div class="block-header">
+        <div>
+          <p class="eyebrow">Usuario</p>
+          <h2>Cambia de usuario y compra entradas</h2>
+        </div>
+        <div class="user-switch">
+          <input id="userInput" type="text" value="usuarioDemo@correo.com" aria-label="Usuario actual">
+          <button id="changeUserBtn">Cambiar usuario</button>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <div>
+          <h3>Eventos disponibles</h3>
+          <div id="eventsList" class="cards"></div>
+        </div>
+        <div>
+          <h3>Mis entradas</h3>
+          <div id="myTickets" class="cards"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
